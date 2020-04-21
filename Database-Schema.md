@@ -51,6 +51,6 @@
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
 
-- index on `[:chirp_id, :user_id], unique: true`
+- index on `[:video_id, :liker_id], unique: true`
 - `video_id` is a foreign key that points to the video that is liked
 - `liker_id` is a foreign key that points to the user that liked the video
