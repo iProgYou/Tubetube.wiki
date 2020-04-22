@@ -1,4 +1,6 @@
-Welcome to the Tubetube wiki! Tubetube is a Youtube clone by Zack Barbieri.
+### Welcome to the Tubetube wiki! 
+
+Tubetube is a Youtube clone by Zack Barbieri.
 
 # Tubetube Design Docs
 
