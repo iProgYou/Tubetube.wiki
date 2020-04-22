@@ -1,4 +1,4 @@
-### User
+### user
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| :-----:|
@@ -14,26 +14,26 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
-### Comment
+### comment
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| :-----:|
 | `id`      | integer | not null, primary key |
 | `body` | text      |    not null |
-| `author_id` | integer      |    not null |
-| `video_id` | integer      |    not null |
+| `author_id` | integer      |    not null, foreign_key |
+| `video_id` | integer      |    not null, foreign_key |
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
 
 - `author_id` is a foreign key that points to the user that authored the comment
 - `video_id` is a foreign key that points to the video that houses the comment
 
-### Video
+### video
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| :-----:|
 | `id`      | integer | not null, primary key |
-| `creator_id` | integer      |    not null,  |
+| `creator_id` | integer      |    not null, foreign_key  |
 | `title` | string      |    not null, unique, indexed |
 | `description` | text      |    not null |
 | `created_at` | datetime      |    not null |
@@ -41,13 +41,13 @@
 
 `creator_id` is a foreign key that refers to the user that uploaded the video
 
-### Likes
+### likes
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| :-----:|
 | `id`      | integer | not null, primary key |
-| `video_id`      | integer | not null |
-| `liker_id`      | integer | not null |
+| `video_id`      | integer | not null, foreign_key |
+| `liker_id`      | integer | not null, foreign_key |
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
 
