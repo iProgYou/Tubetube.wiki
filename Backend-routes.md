@@ -9,7 +9,9 @@
 `video`
 * `GET /api/videos` - returns all of the videos
 * `GET /api/videos/:id` - returns a video and its comments, likes, and comment likes
+* `POST /api/videos/:id` - likes/dislikes a video
 * `POST /api/videos/:id/comments` - leaves a comment on video
+* `POST /api/videos/:id/comments/:id` - likes/dislikes video
 * `POST /api/users/:id/videos` - creates a new video
 
 `tags`
