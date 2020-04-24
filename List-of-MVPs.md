@@ -18,11 +18,11 @@ Tubetube is a clone of Youtube-- a video sharing application.
 # 5. Comments (2 days)
 * Users can comment on other user's videos
 
-# 6. Comment Upvotes (1 days)
-* Users can upvote (like) comments
-
-# 7. Search (2 days)
+# 6. Search (2 days)
 * Anyone can search for a video
+
+# 7. Comment Upvotes (1 days)
+* Users can upvote (like) comments
 
 # 8. Infinite scroll (2 days)
 * Videos will continuously popoulate feed as you scroll
