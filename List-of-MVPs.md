@@ -18,17 +18,17 @@ Tubetube is a clone of Youtube-- a video sharing application.
 # 5. Comments
 * Users can comment on other user's videos
 
-# 6. Comment Upvotes
-* Users can upvote (like) comments
-
-# 7. Search
+# 6. Search
 * Anyone can search for a video
 
-# 8. Infinite scroll
-* Videos will continuously popoulate feed as you scroll
+# 7. Comment Upvotes (Bonus)
+* Users can upvote (like) comments
 
-# 9. Topic and creator subcriptions
+# 8. Infinite scroll (Bonus)
+* Videos will continuously populate feed as you scroll
+
+# 9. Topic and creator subscriptions (Bonus)
 * User can subscribe to topics and creators
 
-# 10. Number of plays 
+# 10. Number of plays (Bonus)
 * Videos have a number displayed for how many times its been watched
