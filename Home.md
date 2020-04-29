@@ -4,7 +4,7 @@ Tubetube is a Youtube clone by Zack Barbieri.
 
 # Tubetube Design Docs
 
-[Tubetube live](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Tubetube live](https://tube-tube.herokuapp.com/#/)
 * [MVP List](https://github.com/iProgYou/Tubetube/wiki/List-of-MVPs)
 * [Database Schema](https://github.com/iProgYou/Tubetube/wiki/Database-Schema)
 * [Sample Schema](https://github.com/iProgYou/Tubetube/wiki/Database-Schema)
